@@ -1,7 +1,7 @@
 This page describes, at a high level, the key concepts you will work with when using Aether. This page aims to be concise, descriptive, and free of jargon.
 
 ## Action
-An action handles an incoming request. Actions are where you define the actual business logic of your application.
+An [[Action || Actions]] handles an incoming request. Actions are where you define the actual business logic of your application.
 
 When working with other server frameworks, you may know actions as "handlers", "RPC handlers", "HTTP handlers", etc. The term action is more generic: it is used regardless of whether the request was sent by RPC or HTTP.
 
