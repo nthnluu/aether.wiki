@@ -8,7 +8,7 @@ func modules() module.Set {
    var modules module.Set
    
    horoscopeService := &service{}
-   modules.Add(action.ServeWithGRPC(&pb.HoroscopeService).Actions(s))
+   modules.Add(action.ServeWithGRPC(&pb.HoroscopeService).Actions(horoscopeService))
 
    return modules
 }
