@@ -1,4 +1,4 @@
-This wiki page describes, at a high level, the key concepts you will work with when using Aether. This page aims to be concise, descriptive, and free of jargon.
+This page describes, at a high level, the key concepts you will work with when using Aether. This page aims to be concise, descriptive, and free of jargon.
 
 ## Action
 An action handles an incoming request. Actions are where you define the actual business logic of your application.
